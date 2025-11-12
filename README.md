@@ -3,3 +3,11 @@ to study or quantify mixing in a system, as the oscillations are highly sensitiv
 rate and spatial inhomogeneity. While not a "machine" in the traditional sense, a mixing machine
 uses a BZ reaction in a reactor to observe the effects of mixing, which can reveal complex 
 dynamics like period-doubling and chaos
+
+before you run the simulations you must have installed these modules:
+
+  - pygame
+  - numba
+  - numpy
+
+usage: python mixing_machine_v2.py
